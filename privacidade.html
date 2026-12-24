@@ -11,19 +11,21 @@
 <p class="m">LoboDeOliveira · Atualizada em 24 de dezembro de 2026</p>
 <p>O LoboDeOliveira é um programa de uso pessoal, usado apenas por quem o criou e pela sua família.</p>
 <h2>O que ele acessa</h2>
-<p>Com a sua autorização, o programa usa a permissão de leitura do Gmail (<code>gmail.readonly</code>). Essa permissão alcança a caixa inteira, mas o programa busca e lê somente mensagens enviadas pela loja Panini.</p>
+<p>Com a sua autorização, o programa usa a permissão de leitura do Gmail (<code>gmail.readonly</code>). Essa permissão alcança a caixa inteira, mas o programa procura somente mensagens cujo assunto indica compra, entrega, viagem, ingresso ou conta a pagar, além das enviadas pela loja Panini.</p>
+<p>Desses resultados, ele não abre mensagens de provedores de e-mail pessoal nem as que parecem trazer senha ou código de acesso.</p>
 <h2>Para que usa</h2>
-<p>Para identificar quadrinhos enviados ou entregues, atualizar a coleção e avisar a própria pessoa.</p>
+<p>Para avisar a própria pessoa sobre compras, entregas, viagens e contas e, com a confirmação dela, anotar no controle financeiro e na agenda da casa. Também atualiza a coleção de quadrinhos. O programa não faz pagamentos.</p>
 <h2>O que guarda</h2>
 <ul>
-<li>O identificador e o assunto das mensagens lidas.</li>
-<li>O tipo de aviso, os títulos, os números das edições e o código de rastreio.</li>
+<li>O identificador, o remetente e o assunto das mensagens encontradas.</li>
+<li>Dados da compra, viagem ou conta: loja, produto, valor, forma de pagamento, datas, número do pedido ou da reserva, local e nome de quem comprou.</li>
+<li>Dos quadrinhos: títulos, números das edições e código de rastreio.</li>
 <li>A autorização do Google, usada para consultar o Gmail.</li>
 </ul>
 <p>O texto completo dos e-mails não é guardado pelo programa. Os dados ficam no computador da casa e nas cópias de segurança dele.</p>
 <h2>Com quem compartilha</h2>
 <ul>
-<li>O assunto e o texto das mensagens da Panini são enviados à API da Anthropic, serviço de inteligência artificial que identifica os títulos e números.</li>
+<li>O remetente, o assunto e o texto das mensagens abertas são enviados à API da Anthropic, serviço de inteligência artificial que identifica esses dados.</li>
 <li>O aviso pronto é enviado à própria pessoa por WhatsApp ou Telegram.</li>
 </ul>
 <p>Os dados não são vendidos, não são usados para publicidade e não são usados pelo programa para treinar modelos de inteligência artificial.</p>
